@@ -7,9 +7,7 @@ author_profile: true
 author: Sayantan
 ---
 
-I am a researcher interested in theoretical computer science and information theory, currently at the University of Cologne, Germany. I am broadly interested in questions with a probabilistic flavour, particularly in classical and quantum information theory and also in sampling algorithms.
-My CV can be found [here](/images/cv_Sayantan.pdf){:target="_blank"} and my research statement can be found [here](/images/Research_statement_Sayantan.pdf){:target="_blank"}.
-\\
+I am a researcher interested in theoretical computer science and information theory, currently at the University of Cologne, Germany, working as a Research Associate with Prof. Andreas Winter. I mainly work on questions related to Quantum Information Theory and Quantum Cryptography. 
 \\
 The main focus of my research so far has been on Quantum Shannon Theory and Quantum Cryptography:
 *  Quantum Shannon Theory: During my PhD I focused on the problem of entanglement transmission over a Quantum Multiple Access Channel in the one shot setting. I devised techniques to sidestep the so called simultaneous smoothing bottleneck. These techniques led to several applications beyond the original problem, including applications related to measurement compression and pure state distillation.
