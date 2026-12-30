@@ -24,3 +24,4 @@ Till date I have also maintained an ongoing and extremely fruitful collaboration
     
 * The paper "A robust and composable device-independent protocol for oblivious transfer using (fully) untrusted quantum devices in the bounded storage model" has been accepted as a contributed talk at TQC 2026.
 <br>
+* The paper "Novel Chain Rules for One-Shot Entropic Quantities via Operational Methods" has been accepted in the IEEE Transactions on Information Theory.
