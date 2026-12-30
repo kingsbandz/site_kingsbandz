@@ -8,8 +8,8 @@ permalink: /contact/
 \\
 **Email**
 
-[kingsbandz@gmail.com](mailto: kingsbandz@gmail.com)\\
-[sayantan.chakraborty@tifr.res.in](mailto:sayantan.chakraborty@tifr.res.in)
+[kingsbandz@gmail.com](mailto:kingsbandz@gmail.com)\\
+[schakra4@uni-koeln.de](mailto:schakra4@uni-koeln.de)
 
 \\
 **Office**\\
