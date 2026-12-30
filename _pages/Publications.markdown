@@ -4,5 +4,5 @@ type: pages
 title: CV
 permalink: /about/
 ---
-A comprehensive list of my works can be found in my CV which can be found [here](/images/CV_Sayantan_with_References.pdf).
+A comprehensive list of my works can be found in my CV which can be found [here](site_kingsbandz/images/CV_Sayantan_with_References.pdf).
 //
